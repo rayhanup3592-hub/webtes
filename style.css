@@ -1,0 +1,51 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0;}
+header{
+  background-image: url(komputer.jpeg); /* Ganti dengan path gambar Anda */
+  background-size: cover; /* Menyesuaikan ukuran gambar agar menutupi seluruh area header */
+  background-position: center; /* Menempatkan gambar di tengah header */
+  background-repeat: no-repeat; /* Mencegah gambar berulang */
+  min-height: 100px; /* Atur tinggi minimum header sesuai kebutuhan */
+  color: white; /* Contoh: warna teks di header */
+  text-align: center; /* Contoh: posisi teks di header */
+  padding: 100px 0; /* Contoh: padding di dalam header */
+  text-align: center;
+}
+
+nav ul{
+  list-style-type: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav ul li a{
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+main{
+  padding: 1rem;
+}
+
+section.page
+{
+  display: none;
+}
+
+section.page.active{
+  display: block;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+}
